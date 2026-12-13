@@ -12,8 +12,8 @@ This repo has a **complete, ready-to-install SD card build** (`firmware/SD_card/
 
 | Package | What it is | Use it if |
 |---|---|---|
-| **[CarPhone_V4_CELL_full_SD.zip](https://github.com/jbecher728/carphonealt/raw/main/dist/CarPhone_V4_CELL_full_SD.zip)** | Complete SD card: stock V4 software + CarPhone-alt, ready to copy | You just want to install it |
-| **[carPhonealt_addons_builder.zip](https://github.com/jbecher728/carphonealt/raw/main/dist/carPhonealt_addons_builder.zip)** | Add-ons, recorded edits and the builder (no stock files) | You want to change `cell_config.py`, build against a newer stock release, or develop |
+| **[CarPhone_V4_CELL_full_SD.zip](https://github.com/harborapps/carphonealt/raw/main/dist/CarPhone_V4_CELL_full_SD.zip)** | Complete SD card: stock V4 software + CarPhone-alt, ready to copy | You just want to install it |
+| **[carPhonealt_addons_builder.zip](https://github.com/harborapps/carphonealt/raw/main/dist/carPhonealt_addons_builder.zip)** | Add-ons, recorded edits and the builder (no stock files) | You want to change `cell_config.py`, build against a newer stock release, or develop |
 
 Both are built from the same source and produce byte-identical firmware. The same files are also browsable in [`firmware/SD_card/`](firmware/SD_card/) and [`addons/`](addons/).
 
